@@ -18,5 +18,7 @@ project.xcworkspace/
 /Data/
 /Il2CppOutputProject/
 
+*.a
+
 # Keep these
 !/Libraries/
