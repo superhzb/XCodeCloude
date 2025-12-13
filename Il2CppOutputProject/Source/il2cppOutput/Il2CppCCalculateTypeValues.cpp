@@ -11719,7 +11719,7 @@ struct YogaSize_t3FF1BB4D590ACFC61602BA2713211CFBF1AA9DCB
 	float ___height;
 };
 #pragma pack(push, tp, 1)
-struct __StaticArrayInitTypeSizeU3D10_tC38CF142534A070C2B94C80666D4D49680A1F92A 
+struct __StaticArrayInitTypeSizeU3D13_t693DFDC6D53D32FD58AF46A75C65A83BC92A3325 
 {
 	union
 	{
@@ -11729,12 +11729,12 @@ struct __StaticArrayInitTypeSizeU3D10_tC38CF142534A070C2B94C80666D4D49680A1F92A
 			{
 			};
 		};
-		uint8_t __StaticArrayInitTypeSizeU3D10_tC38CF142534A070C2B94C80666D4D49680A1F92A__padding[10];
+		uint8_t __StaticArrayInitTypeSizeU3D13_t693DFDC6D53D32FD58AF46A75C65A83BC92A3325__padding[13];
 	};
 };
 #pragma pack(pop, tp)
 #pragma pack(push, tp, 1)
-struct __StaticArrayInitTypeSizeU3D23_tB2B59BB9EC6B09DCE4562153FE47CECC26AD3D1C 
+struct __StaticArrayInitTypeSizeU3D34_t8C5B3DFF6F38947A985E03DD15D308D894FA45AB 
 {
 	union
 	{
@@ -11744,7 +11744,7 @@ struct __StaticArrayInitTypeSizeU3D23_tB2B59BB9EC6B09DCE4562153FE47CECC26AD3D1C
 			{
 			};
 		};
-		uint8_t __StaticArrayInitTypeSizeU3D23_tB2B59BB9EC6B09DCE4562153FE47CECC26AD3D1C__padding[23];
+		uint8_t __StaticArrayInitTypeSizeU3D34_t8C5B3DFF6F38947A985E03DD15D308D894FA45AB__padding[34];
 	};
 };
 #pragma pack(pop, tp)
@@ -29761,6 +29761,12 @@ struct ContextualMenuPopulateEvent_t72C856D9B3951E3AA5901442A98BF6DE7F4258FB  : 
 	EventBase_tD7F89B936EB8074AE31E7B15976C072277371F7C* ___U3CtriggerEventU3Ek__BackingField;
 	ContextualMenuManager_tEE3B1F33FFFD180705467CA625AEBA0F5D63154B* ___m_ContextualMenuManager;
 };
+struct Counter_t42D6A6E220D075FE4BCDB1BC0AB7A278A8304146  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	TextMeshProUGUI_t101091AF4B578BB534C92E9D1EEAF0611636D957* ___counterText;
+	Button_t6786514A57F7AFDEE5431112FEA0CAB24F5AE098* ___incrementButton;
+	int32_t ___count;
+};
 struct DetachFromPanelEvent_t5E26427B0E6AF96F0C522D1FCEDDC078D755E496  : public PanelChangedEventBase_1_t2214183CD8DA6044ECE671FF1DA69DCB8DDC8C39
 {
 };
@@ -30093,9 +30099,6 @@ struct TMP_SubMesh_t03A386328B843ADDDC3D5C53D901B38294142214  : public MonoBehav
 	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___m_mesh;
 	TextMeshPro_t4560AB28A3EAF503895A781A9C625273D833270E* ___m_TextComponent;
 	bool ___m_isRegisteredForEvents;
-};
-struct Test_tE08E78D2148871B8D08F758019DD90BE185E5B2D  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
-{
 };
 struct TextGenerator_t6B84DC798596D3A9944DC346DD453C075EE62366  : public RuntimeObject
 {
@@ -32127,8 +32130,8 @@ struct ScrollerSlider_t9E2F7FDBE4107F3A9E7294597D336BEA67DEB59C  : public Slider
 };
 struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields
 {
-	__StaticArrayInitTypeSizeU3D23_tB2B59BB9EC6B09DCE4562153FE47CECC26AD3D1C ___7295C30B2E14B6C55FD865EB63B52C8D9905D55D179BF7E87B85B63CD2ACA07C;
-	__StaticArrayInitTypeSizeU3D10_tC38CF142534A070C2B94C80666D4D49680A1F92A ___FDC0050AEEFB7E149B6D27F6D3487CB89F13068CE7CBA5BFACD0DAB8F1F703EF;
+	__StaticArrayInitTypeSizeU3D13_t693DFDC6D53D32FD58AF46A75C65A83BC92A3325 ___F238AA744D087B4608E1FC130EEB43E5B853BCD514316281FFA056AD8B40F4AD;
+	__StaticArrayInitTypeSizeU3D34_t8C5B3DFF6F38947A985E03DD15D308D894FA45AB ___FA8FE60C4DECB44EA8BD1D46EBB0450FFAA5386F82EB23FD46626FE8EB0B1A0D;
 };
 struct U3CPrivateImplementationDetailsU3E_t56F624E1051A2E261613B6A81CA2333397F49CB3_StaticFields
 {
@@ -44313,15 +44316,15 @@ const Il2CppTypeDefinitionSizes g_typeDefinitionSize3995 = { sizeof(XmlNode_t318
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize3996;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize3996 = { sizeof(U3CModuleU3E_tBB65183F1134474D09FF49B95625D25472B9BA8B), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize3997;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize3997 = { sizeof(Test_tE08E78D2148871B8D08F758019DD90BE185E5B2D), -1, 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize3997 = { sizeof(Counter_t42D6A6E220D075FE4BCDB1BC0AB7A278A8304146), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize3998;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize3998 = { sizeof(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E)+ sizeof(RuntimeObject), sizeof(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize3999;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize3999 = { sizeof(UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E), -1, 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4000;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4000 = { sizeof(__StaticArrayInitTypeSizeU3D10_tC38CF142534A070C2B94C80666D4D49680A1F92A)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D10_tC38CF142534A070C2B94C80666D4D49680A1F92A), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4000 = { sizeof(__StaticArrayInitTypeSizeU3D13_t693DFDC6D53D32FD58AF46A75C65A83BC92A3325)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D13_t693DFDC6D53D32FD58AF46A75C65A83BC92A3325), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4001;
-const Il2CppTypeDefinitionSizes g_typeDefinitionSize4001 = { sizeof(__StaticArrayInitTypeSizeU3D23_tB2B59BB9EC6B09DCE4562153FE47CECC26AD3D1C)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D23_tB2B59BB9EC6B09DCE4562153FE47CECC26AD3D1C), 0, 0 };
+const Il2CppTypeDefinitionSizes g_typeDefinitionSize4001 = { sizeof(__StaticArrayInitTypeSizeU3D34_t8C5B3DFF6F38947A985E03DD15D308D894FA45AB)+ sizeof(RuntimeObject), sizeof(__StaticArrayInitTypeSizeU3D34_t8C5B3DFF6F38947A985E03DD15D308D894FA45AB), 0, 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4002;
 const Il2CppTypeDefinitionSizes g_typeDefinitionSize4002 = { sizeof(U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA), -1, sizeof(U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields), 0 };
 extern const Il2CppTypeDefinitionSizes g_typeDefinitionSize4003;
